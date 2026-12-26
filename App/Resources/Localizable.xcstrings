@@ -1,0 +1,4794 @@
+{
+  "sourceLanguage" : "ru",
+  "strings" : {
+    "Вставить последнюю" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste last dictation"
+          }
+        }
+      }
+    },
+    "Отпустите %@, чтобы вставить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Release %@ to paste"
+          }
+        }
+      }
+    },
+    "Удалить Fenny" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uninstall Fenny"
+          }
+        }
+      }
+    },
+    "Удалить Fenny…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uninstall Fenny…"
+          }
+        }
+      }
+    },
+    "Удалить Fenny?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uninstall Fenny?"
+          }
+        }
+      }
+    },
+    "Приложение, модель, история, словарь и настройки — всё, что Fenny сохранил на этом Mac." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app, the model, history, vocabulary and settings — everything Fenny keeps on this Mac."
+          }
+        }
+      }
+    },
+    "Fenny удалится с этого Mac вместе со всем, что сохранил. Это нельзя отменить." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny will be removed from this Mac along with everything it saved. This can’t be undone."
+          }
+        }
+      }
+    },
+    "Приложение Fenny" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Fenny app"
+          }
+        }
+      }
+    },
+    "Переместится в Корзину." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moves to the Trash."
+          }
+        }
+      }
+    },
+    "Модель распознавания речи" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speech model"
+          }
+        }
+      }
+    },
+    "Считаю размер…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Measuring…"
+          }
+        }
+      }
+    },
+    "Не скачана." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not downloaded."
+          }
+        }
+      }
+    },
+    "Освободится %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frees %@."
+          }
+        }
+      }
+    },
+    "История диктовок, словарь и статистика" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictation history, vocabulary and stats"
+          }
+        }
+      }
+    },
+    "Настройки и журналы" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings and logs"
+          }
+        }
+      }
+    },
+    "Доступ к микрофону, универсальный доступ и мониторинг ввода будут сброшены." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone, Accessibility and Input Monitoring access will be reset."
+          }
+        }
+      }
+    },
+    "Данные Fenny удалены" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny’s data is deleted"
+          }
+        }
+      }
+    },
+    "Fenny не смог переместить себя в Корзину: он запущен не из папки «Программы». Найдите Fenny там, куда вы его скачали, и перетащите в Корзину." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny couldn’t move itself to the Trash because it isn’t running from the Applications folder. Find Fenny where you downloaded it and drag it to the Trash."
+          }
+        }
+      }
+    },
+    "Fenny не смог переместить себя в Корзину. Перетащите его туда сами — он находится здесь: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny couldn’t move itself to the Trash. Drag it there yourself — it’s here: %@"
+          }
+        }
+      }
+    },
+    "Показать ещё" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show more"
+          }
+        }
+      }
+    },
+    "" : {
+      "shouldTranslate" : false
+    },
+    "%@ — диктовка появится здесь." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ — your dictations will appear here."
+          }
+        }
+      }
+    },
+    "%@ — здесь появятся скорость речи, слова и дни подряд." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ — your speaking speed, words and streaks will show up here."
+          }
+        }
+      }
+    },
+    "%@: %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %@, %@"
+          }
+        }
+      }
+    },
+    "%@: %lld диктовок" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@: %lld dictation"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@: %lld dictations"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@: %lld диктовка"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@: %lld диктовки"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@: %lld диктовок"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@: %lld диктовок"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%@: без диктовок" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: no dictations"
+          }
+        }
+      }
+    },
+    "%lld диктовок" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dictation"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld dictations"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld диктовка"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld диктовки"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld диктовок"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld диктовок"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld дней" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld days"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld день"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld дня"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld дней"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld дней"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld с" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld s"
+          }
+        }
+      }
+    },
+    "%lld слов" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld word"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld words"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld слово"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld слова"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld слов"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld слов"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld терминов" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld term"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld terms"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld термина"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld терминов"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld термин"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld термина"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "1 день" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 day"
+          }
+        }
+      }
+    },
+    "2 дня" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2 days"
+          }
+        }
+      }
+    },
+    "30 дней" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 days"
+          }
+        }
+      }
+    },
+    "7 дней" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 days"
+          }
+        }
+      }
+    },
+    "< 1 мин" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "< 1 min"
+          }
+        }
+      }
+    },
+    "Fenny" : {
+      "shouldTranslate" : false
+    },
+    "Fenny %@ (%@): проблема" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny %1$@ (%2$@): problem"
+          }
+        }
+      }
+    },
+    "Fenny неожиданно закрылся" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny quit unexpectedly"
+          }
+        }
+      }
+    },
+    "Fenny построен на открытых проектах. Спасибо их авторам." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny is built on open-source projects. Thanks to their authors."
+          }
+        }
+      }
+    },
+    "Fenny соберёт диагностику на этом Mac. Ничего не уйдёт, пока вы сами не отправите отчёт. Звук, тексты диктовок, история и словарь в отчёт не попадают." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny collects diagnostics on this Mac. Nothing leaves it until you send the report yourself. Audio, dictated text, history and vocabulary are never included."
+          }
+        }
+      }
+    },
+    "Fenny хранит по дням только числа: слова, секунды, количество диктовок. Без текста и названий приложений. Эти цифры никуда не отправляются." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny keeps only numbers per day: words, seconds, number of dictations. No text and no app names. These numbers are never sent anywhere."
+          }
+        }
+      }
+    },
+    "Fenny: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny: %@"
+          }
+        }
+      }
+    },
+    "Захват звука" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio capture"
+          }
+        }
+      }
+    },
+    "fn свободна" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "fn is free"
+          }
+        }
+      }
+    },
+    "Системная — как в macOS. Индикатор записи всегда тёмный." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System follows macOS. The recording indicator is always dark."
+          }
+        }
+      }
+    },
+    "Как в системе — язык macOS." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System follows your Mac’s language."
+          }
+        }
+      }
+    },
+    "·" : {
+      "shouldTranslate" : false
+    },
+    "Авто" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto"
+          }
+        }
+      }
+    },
+    "Активность" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activity"
+          }
+        }
+      }
+    },
+    "Архив показан в Finder." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The archive is shown in Finder."
+          }
+        }
+      }
+    },
+    "Без «эээ» и повторов" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No “um”s or repeats"
+          }
+        }
+      }
+    },
+    "Без вариантов произношения" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No spoken forms"
+          }
+        }
+      }
+    },
+    "Без рук" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hands-free"
+          }
+        }
+      }
+    },
+    "Благодарности и лицензии" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acknowledgements and licenses"
+          }
+        }
+      }
+    },
+    "Больше" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "More"
+          }
+        }
+      }
+    },
+    "В окне macOS нажмите «Открыть Системные настройки» и включите переключатель у Fenny — дальше я сам." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In the macOS dialog, click “Open System Settings” and turn on the switch next to Fenny. Fenny takes it from there."
+          }
+        }
+      }
+    },
+    "Вернуть" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undo"
+          }
+        }
+      }
+    },
+    "Вернуть отменённую запись" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undo the cancelled recording"
+          }
+        }
+      }
+    },
+    "Версия" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version"
+          }
+        }
+      }
+    },
+    "Версия %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version %@"
+          }
+        }
+      }
+    },
+    "Версия Fenny и macOS, модель Mac, процессор, память" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny and macOS versions, Mac model, chip, memory"
+          }
+        }
+      }
+    },
+    "Версия Fenny, основная версия macOS, семейство чипа (например, M2), язык интерфейса, модель" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny version, macOS major version, chip family (e.g. M2), interface language, model"
+          }
+        }
+      }
+    },
+    "Включите «Универсальный доступ»" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn on Accessibility to insert text"
+          }
+        }
+      }
+    },
+    "Восстанавливать буфер обмена" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore clipboard"
+          }
+        }
+      }
+    },
+    "Вперемешку" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mixed"
+          }
+        }
+      }
+    },
+    "Другие" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Other"
+          }
+        }
+      }
+    },
+    "Языки речи" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictation languages"
+          }
+        }
+      }
+    },
+    "Fenny сам определяет, на каком из выбранных языков вы говорите." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny detects which of these languages you're speaking."
+          }
+        }
+      }
+    },
+    "Время суток" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time of day"
+          }
+        }
+      }
+    },
+    "Вставить последнюю диктовку" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste last dictation"
+          }
+        }
+      }
+    },
+    "Вставляю…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserting…"
+          }
+        }
+      }
+    },
+    "Всё готово" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All set"
+          }
+        }
+      }
+    },
+    "Выйти из Fenny" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit Fenny"
+          }
+        }
+      }
+    },
+    "Говорите, пока держите клавишу. Отпустили — текст вставлен." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speak while holding the key. Let go, and the text is inserted."
+          }
+        }
+      }
+    },
+    "Голосовая диктовка, которая работает только на вашем Mac" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voice dictation that runs entirely on your Mac"
+          }
+        }
+      }
+    },
+    "Готов" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ready"
+          }
+        }
+      }
+    },
+    "Готова · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ready · %@"
+          }
+        }
+      }
+    },
+    "Готовлю к первому запуску…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing for first use…"
+          }
+        }
+      }
+    },
+    "Готовлю модель…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing model…"
+          }
+        }
+      }
+    },
+    "Готовность" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Readiness"
+          }
+        }
+      }
+    },
+    "Готово" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        }
+      }
+    },
+    "Да, помогать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yes, help"
+          }
+        }
+      }
+    },
+    "Далее" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        }
+      }
+    },
+    "Диагностика Fenny во вложении." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny diagnostics attached."
+          }
+        }
+      }
+    },
+    "Диктовок" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictations"
+          }
+        }
+      }
+    },
+    "Добавить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add"
+          }
+        }
+      }
+    },
+    "Добавить термин" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add a term"
+          }
+        }
+      }
+    },
+    "Добавьте термины, которые Fenny пишет неправильно." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add terms that Fenny gets wrong."
+          }
+        }
+      }
+    },
+    "Добро пожаловать в Fenny" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Fenny"
+          }
+        }
+      }
+    },
+    "Доступна новая версия." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A new version is available."
+          }
+        }
+      }
+    },
+    "Доступно обновление…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update available…"
+          }
+        }
+      }
+    },
+    "Если текст попал не туда или запись отменена по ошибке (Esc). Ещё есть в меню Fenny." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When the text landed in the wrong place or a recording was cancelled by mistake (Esc). Also in the Fenny menu."
+          }
+        }
+      }
+    },
+    "Ещё ничего не отправлялось. Первая отправка — на следующий день, не чаще раза в день." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing has been sent yet. The first send happens the next day, then at most once a day."
+          }
+        }
+      }
+    },
+    "Журнал" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Log"
+          }
+        }
+      }
+    },
+    "Журнал Fenny" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny log"
+          }
+        }
+      }
+    },
+    "Журнал Fenny — последние записи о работе (без текстов диктовок)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny log — recent activity entries (no dictated text)"
+          }
+        }
+      }
+    },
+    "Журнал пуст." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The log is empty."
+          }
+        }
+      }
+    },
+    "Загружаю в память…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading into memory…"
+          }
+        }
+      }
+    },
+    "Загрузка отменена." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download canceled."
+          }
+        }
+      }
+    },
+    "Записи старше этого срока удаляются сами." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Older entries are deleted automatically."
+          }
+        }
+      }
+    },
+    "Запись отменена" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recording cancelled"
+          }
+        }
+      }
+    },
+    "Запись уже идёт." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already recording."
+          }
+        }
+      }
+    },
+    "Запускать при входе" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open at login"
+          }
+        }
+      }
+    },
+    "Запускать при входе в систему" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open at login"
+          }
+        }
+      }
+    },
+    "Звук и текст не покидают ваш Mac." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio and text never leave your Mac."
+          }
+        }
+      }
+    },
+    "Запись" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recording"
+          }
+        }
+      }
+    },
+    "Микрофон Mac" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac microphone"
+          }
+        }
+      }
+    },
+    "Fenny слушает микрофон Mac, даже когда подключены наушники." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny listens through the Mac’s microphone, even with headphones connected."
+          }
+        }
+      }
+    },
+    "Тот, что выбран в macOS. Микрофон Bluetooth-наушников включается с задержкой и портит звук в них." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The input selected in macOS. A Bluetooth headset’s microphone starts with a delay and lowers the sound quality in the headset."
+          }
+        }
+      }
+    },
+    "Пока это устройство подключено. Микрофон Bluetooth-наушников включается с задержкой и портит звук в них." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "While this device is connected. A Bluetooth headset’s microphone starts with a delay and lowers the sound quality in the headset."
+          }
+        }
+      }
+    },
+    "Звуки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sounds"
+          }
+        }
+      }
+    },
+    "Идентификатор: %@…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID: %@…"
+          }
+        }
+      }
+    },
+    "Изменить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit"
+          }
+        }
+      }
+    },
+    "Изменить термин" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit term"
+          }
+        }
+      }
+    },
+    "История" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "History"
+          }
+        }
+      }
+    },
+    "История не сохраняется" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "History is not kept"
+          }
+        }
+      }
+    },
+    "История пуста" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No history yet"
+          }
+        }
+      }
+    },
+    "История удаляется сама." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "History deletes itself."
+          }
+        }
+      }
+    },
+    "Как вы диктуете" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How you dictate"
+          }
+        }
+      }
+    },
+    "Как вызывать диктовку и как Fenny себя ведёт." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How to start dictation and how Fenny behaves."
+          }
+        }
+      }
+    },
+    "Как звучит (через запятую)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sounds like (comma-separated)"
+          }
+        }
+      }
+    },
+    "Как писать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spelling"
+          }
+        }
+      }
+    },
+    "Клавиша" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Key"
+          }
+        }
+      }
+    },
+    "Клавиша диктовки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictation key"
+          }
+        }
+      }
+    },
+    "Клавиша диктовки: подробно" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictation key: details"
+          }
+        }
+      }
+    },
+    "нет: перехват выключен" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no: key capture is off"
+          }
+        }
+      }
+    },
+    "нет: включён защищённый ввод" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no: secure input is on"
+          }
+        }
+      }
+    },
+    "нет: перехват не получает нажатия" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no: key capture gets no key presses"
+          }
+        }
+      }
+    },
+    "нет: нажатия не распознаны" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no: presses were not recognized"
+          }
+        }
+      }
+    },
+    "не проверено: нажатий ещё не было" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "not tested: no presses yet"
+          }
+        }
+      }
+    },
+    "Нажмите клавишу. Если здесь ничего не меняется, macOS её не видит." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press the key. If nothing changes here, macOS does not see it."
+          }
+        }
+      }
+    },
+    "macOS видит нажатие, но до Fenny оно не доходит" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS sees the key, but it does not reach Fenny"
+          }
+        }
+      }
+    },
+    "macOS видит нажатие, но сейчас включён защищённый ввод" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS sees the key, but secure input is on right now"
+          }
+        }
+      }
+    },
+    "Fenny получает нажатие, но как другую клавишу" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny gets the press, but as a different key"
+          }
+        }
+      }
+    },
+    "Fenny видит клавишу, но macOS сообщает, что зажата %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny sees the key, but macOS reports %@ as held"
+          }
+        }
+      }
+    },
+    "Fenny видит клавишу, но не принимает нажатие" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny sees the key but does not take the press"
+          }
+        }
+      }
+    },
+    "Fenny видит нажатие" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny sees the key"
+          }
+        }
+      }
+    },
+    "Диктовка на паузе: активно поле пароля или защищённый ввод" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictation is paused: a password field or secure input is active"
+          }
+        }
+      }
+    },
+    "Клавиша не сработала. Нажмите её ещё раз" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The key did not register. Press it again"
+          }
+        }
+      }
+    },
+    "Клавиша диктовки работает" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictation key works"
+          }
+        }
+      }
+    },
+    "Копировать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy"
+          }
+        }
+      }
+    },
+    "Меньше" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Less"
+          }
+        }
+      }
+    },
+    "Микрофон" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone"
+          }
+        }
+      }
+    },
+    "Микрофон не найден." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No microphone found."
+          }
+        }
+      }
+    },
+    "Модель" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model"
+          }
+        }
+      }
+    },
+    "Модель Mac" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac model"
+          }
+        }
+      }
+    },
+    "Модель выгружена." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The model was unloaded."
+          }
+        }
+      }
+    },
+    "Скачиваем модель" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading model"
+          }
+        }
+      }
+    },
+    "Модель готова" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model is ready"
+          }
+        }
+      }
+    },
+    "Модель ещё готовится (первый раз — несколько минут)…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model is still preparing (a few minutes the first time)…"
+          }
+        }
+      }
+    },
+    "Модель ещё готовится…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model is still preparing…"
+          }
+        }
+      }
+    },
+    "Модель ещё скачивается…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model is still downloading…"
+          }
+        }
+      }
+    },
+    "Модель не загрузилась" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model failed to load"
+          }
+        }
+      }
+    },
+    "Модель не загрузилась — см. настройки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model failed to load — see Settings"
+          }
+        }
+      }
+    },
+    "Модель не найдена на сервере загрузки. Попробуйте позже." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The model was not found on the download server. Try again later."
+          }
+        }
+      }
+    },
+    "Модель распознавания не загружена." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The speech model isn’t loaded."
+          }
+        }
+      }
+    },
+    "Модель распознавания не скачана." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The speech model is not downloaded."
+          }
+        }
+      }
+    },
+    "Можно не ждать — загрузка продолжится в фоне." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No need to wait — the download continues in the background."
+          }
+        }
+      }
+    },
+    "Мониторинг ввода" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Input Monitoring"
+          }
+        }
+      }
+    },
+    "Надиктовано слов" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Words dictated"
+          }
+        }
+      }
+    },
+    "Нажмите %@, чтобы начать говорить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press %@ to start speaking"
+          }
+        }
+      }
+    },
+    "Нажмите «Разрешить» в системном окне." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click “Allow” in the system dialog."
+          }
+        }
+      }
+    },
+    "Нажмите «Разрешить» — Fenny по очереди откроет нужные настройки." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click Allow and Fenny opens each setting in turn."
+          }
+        }
+      }
+    },
+    "Нажмите один раз, чтобы начать, и ещё раз, чтобы закончить." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press once to start and again to finish."
+          }
+        }
+      }
+    },
+    "Назад" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back"
+          }
+        }
+      }
+    },
+    "Написать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Write"
+          }
+        }
+      }
+    },
+    "Написать в Telegram" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Message on Telegram"
+          }
+        }
+      }
+    },
+    "Например: «Привет, это Fenny. Сделай рефакторинг useEffect и закоммить в main»." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For example: “Hi, this is Fenny. Refactor the useEffect hook and commit to main.”"
+          }
+        }
+      }
+    },
+    "Например: загрузка обрывается на 40% через Wi-Fi в офисе." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For example: the download stops at 40% on the office Wi-Fi."
+          }
+        }
+      }
+    },
+    "Например: после нажатия fn ничего не происходит в Telegram." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For example: pressing fn does nothing in Telegram."
+          }
+        }
+      }
+    },
+    "Настройки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        }
+      }
+    },
+    "Настройки Fenny" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny settings"
+          }
+        }
+      }
+    },
+    "Настройки…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings…"
+          }
+        }
+      }
+    },
+    "Начать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get started"
+          }
+        }
+      }
+    },
+    "Не выдано" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not allowed"
+          }
+        }
+      }
+    },
+    "Не попадает: звук, тексты диктовок, история, словарь, названия приложений" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Never included: audio, dictated text, history, vocabulary, app names"
+          }
+        }
+      }
+    },
+    "Не сейчас" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not now"
+          }
+        }
+      }
+    },
+    "Не скачана · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not downloaded · %@"
+          }
+        }
+      }
+    },
+    "Не удалось вставить — нажмите ⌘V" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t paste — press ⌘V"
+          }
+        }
+      }
+    },
+    "Не удалось выбрать микрофон: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t select the microphone: %@"
+          }
+        }
+      }
+    },
+    "Не удалось запустить захват звука: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t start audio capture: %@"
+          }
+        }
+      }
+    },
+    "Не удалось распознать речь" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t recognize speech"
+          }
+        }
+      }
+    },
+    "Не удалось скачать модель" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t download the model"
+          }
+        }
+      }
+    },
+    "Не удалось скачать модель. Повторите или сообщите о проблеме." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t download the model. Try again or report a problem."
+          }
+        }
+      }
+    },
+    "Не удалось собрать архив. Скопируйте текст отчёта вместо него." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t create the archive. Copy the report text instead."
+          }
+        }
+      }
+    },
+    "Не удалось создать источник событий клавиатуры." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t create a keyboard event source."
+          }
+        }
+      }
+    },
+    "Не удалось создать событие клавиатуры." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t create a keyboard event."
+          }
+        }
+      }
+    },
+    "Не удаётся связаться с сервером загрузки (huggingface.co). Возможно, он недоступен из вашей сети — попробуйте позже или через другую сеть." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can’t reach the download server (huggingface.co). It may be blocked on your network — try again later or on another network."
+          }
+        }
+      }
+    },
+    "Не хватает места на диске. Освободите место и повторите." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not enough disk space. Free up some space and try again."
+          }
+        }
+      }
+    },
+    "Не хватает места на диске: нужно %@. Освободите место и повторите." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not enough disk space: %@ needed. Free up some space and try again."
+          }
+        }
+      }
+    },
+    "Не хранить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Don’t keep"
+          }
+        }
+      }
+    },
+    "Недостаточно места на диске: нужно %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not enough disk space: %@ needed."
+          }
+        }
+      }
+    },
+    "Несколько секунд. Можно продолжать." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A few seconds. You can continue."
+          }
+        }
+      }
+    },
+    "Несколько языков" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multiple languages"
+          }
+        }
+      }
+    },
+    "Нет доступа «Универсальный доступ» — вставка невозможна." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accessibility access is off, so text can’t be inserted."
+          }
+        }
+      }
+    },
+    "Нет модели распознавания" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No speech model"
+          }
+        }
+      }
+    },
+    "Нет подключения к интернету. Проверьте сеть и повторите." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No internet connection. Check your network and try again."
+          }
+        }
+      }
+    },
+    "Нет, спасибо" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No, thanks"
+          }
+        }
+      }
+    },
+    "Нечего вставлять" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing to paste"
+          }
+        }
+      }
+    },
+    "Нечего вставлять." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing to insert."
+          }
+        }
+      }
+    },
+    "Никогда: звук, тексты диктовок, история, словарь, названия приложений и окон, пути к файлам." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Never: audio, dictated text, history, vocabulary, app and window names, file paths."
+          }
+        }
+      }
+    },
+    "Ничего не найдено" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No results"
+          }
+        }
+      }
+    },
+    "Ничего не отправлять" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send nothing"
+          }
+        }
+      }
+    },
+    "Нужен доступ к микрофону" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone access needed"
+          }
+        }
+      }
+    },
+    "Нужен перезапуск" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart needed"
+          }
+        }
+      }
+    },
+    "О программе" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
+          }
+        }
+      }
+    },
+    "Оба" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Both"
+          }
+        }
+      }
+    },
+    "Обновления" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Updates"
+          }
+        }
+      }
+    },
+    "Обычно несколько секунд." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usually a few seconds."
+          }
+        }
+      }
+    },
+    "Около %@, скачивается один раз. Дальше всё работает без интернета." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About %@, downloaded once. After that, everything works offline."
+          }
+        }
+      }
+    },
+    "Опишите, что случилось:" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Describe what happened:"
+          }
+        }
+      }
+    },
+    "Освободится %@. Диктовка не будет работать, пока вы не скачаете модель снова." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This frees %@. Dictation won’t work until you download the model again."
+          }
+        }
+      }
+    },
+    "Основное" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General"
+          }
+        }
+      }
+    },
+    "Закончить и вставить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish and paste"
+          }
+        }
+      }
+    },
+    "Отменить запись" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel recording"
+          }
+        }
+      }
+    },
+    "Открыть" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open"
+          }
+        }
+      }
+    },
+    "Открыть этот раздел Системных настроек" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open this section of System Settings"
+          }
+        }
+      }
+    },
+    "Открыть настройки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open System Settings"
+          }
+        }
+      }
+    },
+    "Открыть настройки клавиатуры" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open keyboard settings"
+          }
+        }
+      }
+    },
+    "Откуда отчёт" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Report opened from"
+          }
+        }
+      }
+    },
+    "Отмена" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "Отменено" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelled"
+          }
+        }
+      }
+    },
+    "Отменить загрузку" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel download"
+          }
+        }
+      }
+    },
+    "Отправить отчёт? Вы увидите всё, что в нём, и сами выберете, как отправить." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send a report? You’ll see everything in it and choose how to send it."
+          }
+        }
+      }
+    },
+    "Отправить отчёт…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send report…"
+          }
+        }
+      }
+    },
+    "Отправить письмом" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send by email"
+          }
+        }
+      }
+    },
+    "Отчётов о сбоях Fenny нет" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Fenny crash reports"
+          }
+        }
+      }
+    },
+    "Отчёты о сбоях" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crash reports"
+          }
+        }
+      }
+    },
+    "Отчёты о сбоях Fenny — без имени пользователя, путей и идентификаторов Mac" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny crash reports — without your user name, paths or Mac identifiers"
+          }
+        }
+      }
+    },
+    "Отчёты о сбоях Fenny: %lld (имя пользователя и пути убраны)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny crash reports: %lld (user name and paths removed)"
+          }
+        }
+      }
+    },
+    "Оформление" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appearance"
+          }
+        }
+      }
+    },
+    "Оценка: если бы вы печатали со скоростью %lld слов/мин" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estimate, assuming you type at %lld wpm"
+          }
+        }
+      }
+    },
+    "Очистить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear"
+          }
+        }
+      }
+    },
+    "Очистить всю историю?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear all history?"
+          }
+        }
+      }
+    },
+    "Очистить историю…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear history…"
+          }
+        }
+      }
+    },
+    "Ошибка загрузки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download error"
+          }
+        }
+      }
+    },
+    "Ошибки — только их тип (например, «нет сети»), без текста" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Errors — only their type (e.g. “no network”), no text"
+          }
+        }
+      }
+    },
+    "Память" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Memory"
+          }
+        }
+      }
+    },
+    "Перезапускаю Fenny, чтобы macOS применила разрешения…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restarting Fenny so macOS applies the permissions…"
+          }
+        }
+      }
+    },
+    "Перезапустить Fenny" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart Fenny"
+          }
+        }
+      }
+    },
+    "Перезапустить сейчас" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restart now"
+          }
+        }
+      }
+    },
+    "Переключать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toggle"
+          }
+        }
+      }
+    },
+    "Перетащите архив из Finder в чат поддержки и опишите проблему." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drag the archive from Finder into the support chat and describe the problem."
+          }
+        }
+      }
+    },
+    "Письмо на %@ откроется в вашей почте с архивом во вложении — отправляете вы сами." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An email to %@ opens in your mail app with the archive attached — you send it yourself."
+          }
+        }
+      }
+    },
+    "Письмо открыто в почте — проверьте и отправьте его." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The email is open in your mail app — review and send it."
+          }
+        }
+      }
+    },
+    "Поведение" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Behavior"
+          }
+        }
+      }
+    },
+    "Повторить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try again"
+          }
+        }
+      }
+    },
+    "Поддержка" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Support"
+          }
+        }
+      }
+    },
+    "Позже" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Later"
+          }
+        }
+      }
+    },
+    "Поиск по тексту" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search"
+          }
+        }
+      }
+    },
+    "Пока меньше страницы текста" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Less than a page of text so far"
+          }
+        }
+      }
+    },
+    "Пока нет статистики" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No statistics yet"
+          }
+        }
+      }
+    },
+    "Пока ничего не надиктовано. %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing dictated yet. %@."
+          }
+        }
+      }
+    },
+    "Показать в Finder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show in Finder"
+          }
+        }
+      }
+    },
+    "Помогать улучшать Fenny" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Help improve Fenny"
+          }
+        }
+      }
+    },
+    "Помогать улучшать Fenny?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Help improve Fenny?"
+          }
+        }
+      }
+    },
+    "Попробовать снова" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try again"
+          }
+        }
+      }
+    },
+    "Попробуйте" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try it"
+          }
+        }
+      }
+    },
+    "После вставки в буфер возвращается то, что там было." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After inserting, puts back what was on the clipboard."
+          }
+        }
+      }
+    },
+    "Последние %lld недель, по словам в день" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Last %lld week, by words per day"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Last %lld weeks, by words per day"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Последняя %lld неделя, по словам в день"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Последние %lld недели, по словам в день"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Последние %lld недель, по словам в день"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Последние %lld недель, по словам в день"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Последние диктовки. Хранятся только на этом Mac." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recent dictations, stored only on this Mac."
+          }
+        }
+      }
+    },
+    "Последняя диктовка" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last dictation"
+          }
+        }
+      }
+    },
+    "Последняя отправка, как есть" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last send, exactly as sent"
+          }
+        }
+      }
+    },
+    "Последняя отправка: %@. Не чаще раза в день." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Last sent: %@. At most once a day."
+          }
+        }
+      }
+    },
+    "Почта" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email"
+          }
+        }
+      }
+    },
+    "Появится после нескольких диктовок" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows up after a few dictations"
+          }
+        }
+      }
+    },
+    "Правый ⌘" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Right ⌘"
+          }
+        }
+      }
+    },
+    "Правый ⌥" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Right ⌥"
+          }
+        }
+      }
+    },
+    "При первом запуске это может занять несколько минут — один раз. Дальше будет секунды." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The first time, this can take a few minutes. After that, it takes seconds."
+          }
+        }
+      }
+    },
+    "При первом запуске это может занять несколько минут — один раз. Можно нажать «Далее»: Fenny сообщит, когда будет готов." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The first time, this can take a few minutes. You can click Continue — Fenny will let you know when it’s ready."
+          }
+        }
+      }
+    },
+    "Приватность" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy"
+          }
+        }
+      }
+    },
+    "Приватность и о программе" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy & about"
+          }
+        }
+      }
+    },
+    "Приводить текст в порядок" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clean up text"
+          }
+        }
+      }
+    },
+    "Привожу в порядок…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cleaning up…"
+          }
+        }
+      }
+    },
+    "Приложение" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App"
+          }
+        }
+      }
+    },
+    "Приложение повреждено — переустановите Fenny." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The app is damaged — please reinstall Fenny."
+          }
+        }
+      }
+    },
+    "Приложите к письму архив — он показан в Finder." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attach the archive to the email — it’s shown in Finder."
+          }
+        }
+      }
+    },
+    "Проверить обновления…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check for updates…"
+          }
+        }
+      }
+    },
+    "Проверяем…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checking…"
+          }
+        }
+      }
+    },
+    "Пропустить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip"
+          }
+        }
+      }
+    },
+    "Процессор" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chip"
+          }
+        }
+      }
+    },
+    "Работает офлайн" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Works offline"
+          }
+        }
+      }
+    },
+    "Обезличенные счётчики (сколько диктовок и ошибок, как быстро работает распознавание) и отчёты о сбоях. Без текста, звука и названий приложений." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anonymous counters (how many dictations and errors, how fast recognition is) and crash reports. No text, audio or app names."
+          }
+        }
+      }
+    },
+    "Fenny сам узнаёт на %@, вышла ли новая версия. Отправляется только номер версии — ни звука, ни текста." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny checks %@ for new versions by itself. Only the version number is sent — no audio, no text."
+          }
+        }
+      }
+    },
+    "Разработчик — Дмитрий Бабичев" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Made by Dmitry Babichev"
+          }
+        }
+      }
+    },
+    "Разрешение выдано, но macOS применит «Мониторинг ввода» только после перезапуска. Перезапустите Fenny — и клавиша диктовки заработает." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permission granted, but macOS applies Input Monitoring only after a restart. Restart Fenny and the dictation key will work."
+          }
+        }
+      }
+    },
+    "Разрешения" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permissions"
+          }
+        }
+      }
+    },
+    "Разрешено" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allowed"
+          }
+        }
+      }
+    },
+    "Разрешить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow"
+          }
+        }
+      }
+    },
+    "Распознавание и очистка текста выполняются на этом компьютере. Никакого облака." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recognition and text cleanup run on this computer. No cloud."
+          }
+        }
+      }
+    },
+    "Распознавание речи" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speech recognition"
+          }
+        }
+      }
+    },
+    "Распознаю…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcribing…"
+          }
+        }
+      }
+    },
+    "Режим" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mode"
+          }
+        }
+      }
+    },
+    "Ровно этот текст и эти файлы — можно проверить перед отправкой." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exactly this text and these files — review them before sending."
+          }
+        }
+      }
+    },
+    "Сайт Fenny" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny website"
+          }
+        }
+      }
+    },
+    "Самая длинная серия" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Longest streak"
+          }
+        }
+      }
+    },
+    "Сбои (%lld)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crashes (%lld)"
+          }
+        }
+      }
+    },
+    "Сбросить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset"
+          }
+        }
+      }
+    },
+    "Сбросить статистику…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset statistics…"
+          }
+        }
+      }
+    },
+    "Сбросить статистику?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset statistics?"
+          }
+        }
+      }
+    },
+    "Светлая" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light"
+          }
+        }
+      }
+    },
+    "Свободно на диске" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Free disk space"
+          }
+        }
+      }
+    },
+    "Сводка" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Summary"
+          }
+        }
+      }
+    },
+    "Сделай рефакторинг useEffect и закоммить в main" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refactor the useEffect hook and commit to main"
+          }
+        }
+      }
+    },
+    "Сегодня: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Today: %@"
+          }
+        }
+      }
+    },
+    "Сейчас выключено: ничего не собирается и не отправляется." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Currently off: nothing is collected or sent."
+          }
+        }
+      }
+    },
+    "Сервер загрузки ответил некорректно. Попробуйте позже." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The download server sent an invalid response. Try again later."
+          }
+        }
+      }
+    },
+    "Сервер загрузки ответил ошибкой (%lld). Попробуйте позже." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The download server returned an error (%lld). Try again later."
+          }
+        }
+      }
+    },
+    "Системная" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System"
+          }
+        }
+      }
+    },
+    "Как в системе" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System"
+          }
+        }
+      }
+    },
+    "Скачайте модель в настройках — без неё диктовка не работает." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download a model in Settings — dictation needs one to work."
+          }
+        }
+      }
+    },
+    "Скачанный файл повреждён — контрольная сумма не совпала. Повторите загрузку." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The downloaded file is damaged — the checksum didn’t match. Download it again."
+          }
+        }
+      }
+    },
+    "Скачанный файл повреждён. Попробуйте скачать ещё раз." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The downloaded file is damaged. Try downloading again."
+          }
+        }
+      }
+    },
+    "Скачать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download"
+          }
+        }
+      }
+    },
+    "Скачать модель" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download model"
+          }
+        }
+      }
+    },
+    "Скачивается: %@ из %@ · %lld%%" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading: %1$@ of %2$@ · %3$lld%%"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скачивается: %1$@ из %2$@ · %3$lld%%"
+          }
+        }
+      }
+    },
+    "Скачиваю модель…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading model…"
+          }
+        }
+      }
+    },
+    "Сколько вы надиктовали и как быстро говорите. Считается только на этом Mac." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How much you have dictated and how fast you speak. Counted on this Mac only."
+          }
+        }
+      }
+    },
+    "Скопировано" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied"
+          }
+        }
+      }
+    },
+    "Скопировать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy"
+          }
+        }
+      }
+    },
+    "Скорость речи" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speaking speed"
+          }
+        }
+      }
+    },
+    "Скорость: медиана и 90-й процентиль задержки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speed: median and 90th-percentile latency"
+          }
+        }
+      }
+    },
+    "Следующая отправка (так она выглядит сейчас)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next send (as it looks right now)"
+          }
+        }
+      }
+    },
+    "Словарь" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vocabulary"
+          }
+        }
+      }
+    },
+    "Словарь пуст" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No terms yet"
+          }
+        }
+      }
+    },
+    "Случайный идентификатор установки — ни с чем не связан, можно сменить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A random install ID — not linked to anything, can be reset"
+          }
+        }
+      }
+    },
+    "Нажмите %@, чтобы вставить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press %@ to paste"
+          }
+        }
+      }
+    },
+    "Слушаю…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listening…"
+          }
+        }
+      }
+    },
+    "Сменить идентификатор" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset ID"
+          }
+        }
+      }
+    },
+    "Сначала скачайте модель в настройках" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download a model in Settings first"
+          }
+        }
+      }
+    },
+    "Соберёт диагностику: версии, состояние модели и разрешений, журнал Fenny. Вы увидите всё перед отправкой." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collects diagnostics: versions, model and permission status, the Fenny log. You’ll see everything before sending."
+          }
+        }
+      }
+    },
+    "Сообщить о проблеме" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Report a problem"
+          }
+        }
+      }
+    },
+    "Сообщить о проблеме…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Report a problem…"
+          }
+        }
+      }
+    },
+    "Сообщить…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Report…"
+          }
+        }
+      }
+    },
+    "Состояние" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status"
+          }
+        }
+      }
+    },
+    "Состояние модели и разрешений, текущие настройки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model and permission status, current settings"
+          }
+        }
+      }
+    },
+    "Сохранить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        }
+      }
+    },
+    "Средняя по всем записям" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Average over all recordings"
+          }
+        }
+      }
+    },
+    "Статистика" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insights"
+          }
+        }
+      }
+    },
+    "Стирает историю диктовок и временные файлы. Словарь, настройки и модель остаются." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erases dictation history and temporary files. Vocabulary, settings and the model stay."
+          }
+        }
+      }
+    },
+    "Счётчики за каждый день: диктовки, слова, секунды речи, «удерживать» и «без рук», отмены" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daily counters: dictations, words, seconds of speech, hold vs. hands-free, cancels"
+          }
+        }
+      }
+    },
+    "Только счётчики" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Just counters"
+          }
+        }
+      }
+    },
+    "Счётчики слов, времени и дней начнутся с нуля. История и словарь не изменятся." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Word, time and day counters start from zero. History and vocabulary stay as they are."
+          }
+        }
+      }
+    },
+    "Сэкономлено" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time saved"
+          }
+        }
+      }
+    },
+    "Текст не сохраняется после вставки. Уже сохранённая история удалена." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text is not kept after it is pasted. Previously saved history has been deleted."
+          }
+        }
+      }
+    },
+    "Текст отчёта скопирован (без файлов сбоев)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Report text copied (without crash files)."
+          }
+        }
+      }
+    },
+    "Текст скопирован — вставьте ⌘V" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied — press ⌘V to paste"
+          }
+        }
+      }
+    },
+    "Текущая серия" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Current streak"
+          }
+        }
+      }
+    },
+    "Тема" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theme"
+          }
+        }
+      }
+    },
+    "Термины" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terms"
+          }
+        }
+      }
+    },
+    "Термины, которые Fenny должен писать правильно: Kubernetes, useEffect, названия проектов." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terms Fenny should always spell right: Kubernetes, useEffect, project names."
+          }
+        }
+      }
+    },
+    "Тихие щелчки в начале и в конце записи." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soft clicks when recording starts and ends."
+          }
+        }
+      }
+    },
+    "Только на этом Mac" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only on this Mac"
+          }
+        }
+      }
+    },
+    "Два разрешения" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Two permissions"
+          }
+        }
+      }
+    },
+    "Тёмная" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dark"
+          }
+        }
+      }
+    },
+    "Убирает «эээ», повторы и оговорки, расставляет заглавные и точку. Мгновенно, локально." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Removes “um”s, repeats and slips; adds capitals and periods. Instant and local."
+          }
+        }
+      }
+    },
+    "Удалить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "Удалить запись" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete entry"
+          }
+        }
+      }
+    },
+    "Удалить историю и кэш" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete history and cache"
+          }
+        }
+      }
+    },
+    "Удалить историю и кэш?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete history and cache?"
+          }
+        }
+      }
+    },
+    "Удалить модель?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete the model?"
+          }
+        }
+      }
+    },
+    "Удалить модель…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete model…"
+          }
+        }
+      }
+    },
+    "Удалить…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete…"
+          }
+        }
+      }
+    },
+    "Удалятся все %lld записей. Это нельзя отменить." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld entry will be deleted. This can’t be undone."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "All %lld entries will be deleted. This can’t be undone."
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Удалятся все %lld записи. Это нельзя отменить."
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Удалятся все %lld записей. Это нельзя отменить."
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Удалится %lld запись. Это нельзя отменить."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Удалятся все %lld записи. Это нельзя отменить."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Удалятся все записи истории и временные файлы Fenny. Словарь, настройки и модель останутся. Это нельзя отменить." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All history entries and Fenny’s temporary files will be deleted. Vocabulary, settings and the model stay. This can’t be undone."
+          }
+        }
+      }
+    },
+    "Удерживайте %@ и говорите" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold %@ and speak"
+          }
+        }
+      }
+    },
+    "Удерживайте %@, говорите, отпустите — текст появится там, где курсор." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold %@, speak, let go — the text appears at your cursor."
+          }
+        }
+      }
+    },
+    "Удерживайте для короткой фразы или нажмите дважды, чтобы говорить без рук." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold for a quick phrase, or double-press to talk hands-free."
+          }
+        }
+      }
+    },
+    "Удерживать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold"
+          }
+        }
+      }
+    },
+    "Удерживая клавишу" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Holding the key"
+          }
+        }
+      }
+    },
+    "Универсальный доступ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accessibility"
+          }
+        }
+      }
+    },
+    "Уровень звука" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio level"
+          }
+        }
+      }
+    },
+    "Установлено в" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installed in"
+          }
+        }
+      }
+    },
+    "Файлы модели неполные — удалите и загрузите заново." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model files are incomplete. Delete and download again."
+          }
+        }
+      }
+    },
+    "Файлы модели неполные. Удалите модель и скачайте заново." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The model files are incomplete. Delete the model and download it again."
+          }
+        }
+      }
+    },
+    "Файлы модели повреждены. Удалите модель и скачайте заново." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The model files are damaged. Delete the model and download it again."
+          }
+        }
+      }
+    },
+    "Хранится только на этом Mac и стирается через выбранный срок. Можно не хранить вовсе." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kept only on this Mac and erased after the period you choose. Or don’t keep it at all."
+          }
+        }
+      }
+    },
+    "Хранить историю" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep history"
+          }
+        }
+      }
+    },
+    "Чаще всего %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Most often %@"
+          }
+        }
+      }
+    },
+    "Что будет в отчёте" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What the report contains"
+          }
+        }
+      }
+    },
+    "Что вы делали, когда Fenny закрылся? (необязательно)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What were you doing when Fenny quit? (optional)"
+          }
+        }
+      }
+    },
+    "Что именно отправляется" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What exactly is sent"
+          }
+        }
+      }
+    },
+    "Что случилось" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What happened"
+          }
+        }
+      }
+    },
+    "Что случилось?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What happened?"
+          }
+        }
+      }
+    },
+    "Чтобы вставлять текст в активное приложение." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To insert text into the active app."
+          }
+        }
+      }
+    },
+    "Чтобы замечать нажатие клавиши диктовки в любом приложении." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To notice the dictation key in any app."
+          }
+        }
+      }
+    },
+    "Чтобы начать, нужна модель распознавания. Скачивается один раз (%@), дальше всё работает без сети." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To get started, Fenny needs a speech model. It downloads once (%@); after that everything works offline."
+          }
+        }
+      }
+    },
+    "Чтобы слышать вас, пока нажата клавиша диктовки." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To hear you while the dictation key is held."
+          }
+        }
+      }
+    },
+    "Эта версия модели не поддерживается. Удалите модель и скачайте заново." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This model version isn’t supported. Delete the model and download it again."
+          }
+        }
+      }
+    },
+    "Этот микрофон не поддерживается. Выберите другой в настройках." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This microphone isn’t supported. Choose another one in Settings."
+          }
+        }
+      }
+    },
+    "Язык" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language"
+          }
+        }
+      }
+    },
+    "Язык интерфейса" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App language"
+          }
+        }
+      }
+    },
+    "Язык интерфейса сменится после перезапуска Fenny." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The new app language applies after Fenny restarts."
+          }
+        }
+      }
+    },
+    "Языки речи: сколько диктовок на каждом языке" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speech languages: how many dictations in each language"
+          }
+        }
+      }
+    },
+    "да" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "yes"
+          }
+        }
+      }
+    },
+    "кубернетис, кубер" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "cooper netties, kuber"
+          }
+        }
+      }
+    },
+    "не скачана" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "not downloaded"
+          }
+        }
+      }
+    },
+    "нет" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no"
+          }
+        }
+      }
+    },
+    "правый ⌘" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "right ⌘"
+          }
+        }
+      }
+    },
+    "правый ⌥" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "right ⌥"
+          }
+        }
+      }
+    },
+    "скачана · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "downloaded · %@"
+          }
+        }
+      }
+    },
+    "скачивается · %lld%%" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "downloading · %lld%%"
+          }
+        }
+      }
+    },
+    "слов/мин" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "wpm"
+          }
+        }
+      }
+    },
+    "≈ %lld страниц текста" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "≈ %lld page of text"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "≈ %lld pages of text"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "≈ %lld страница текста"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "≈ %lld страницы текста"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "≈ %lld страниц текста"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "≈ %lld страниц текста"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "≈ в %@ раза быстрее, чем печатать" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "≈ %@× faster than typing"
+          }
+        }
+      }
+    },
+    "Обезличенные счётчики: сколько было диктовок и ошибок, как быстро работает распознавание. И отчёты о сбоях." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anonymous counters: how many dictations and errors, how fast recognition runs. And crash reports."
+          }
+        }
+      }
+    },
+    "Ваш голос и текст никогда не покидают Mac — ни в каком виде, даже зашифрованными. Статистика — только счётчики и отчёты о сбоях." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your voice and your words never leave your Mac — in no form, not even encrypted. Statistics are just counters and crash reports."
+          }
+        }
+      }
+    },
+    "Всё на вашем Mac" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Everything stays on your Mac"
+          }
+        }
+      }
+    },
+    "Голос и текст никуда не уходят" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your voice and words never leave it"
+          }
+        }
+      }
+    },
+    "Быстро" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fast"
+          }
+        }
+      }
+    },
+    "Текст появляется за секунды" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text appears in seconds"
+          }
+        }
+      }
+    },
+    "Локальные открытые модели" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local open models"
+          }
+        }
+      }
+    },
+    "Работает без интернета" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Works offline"
+          }
+        }
+      }
+    },
+    "Безопасно" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Secure"
+          }
+        }
+      }
+    },
+    "Без облака и аккаунтов" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No cloud, no account"
+          }
+        }
+      }
+    },
+    "onboarding.done.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You're all set"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Всё готово"
+          }
+        }
+      }
+    },
+    "Клавиша для диктовки" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dictation key"
+          }
+        }
+      }
+    },
+    "Удобнее всего fn. Если не хотите её освобождать — возьмите другую." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "fn is the handiest. If you'd rather not free it up, pick another key."
+          }
+        }
+      }
+    },
+    "Рекомендуем" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recommended"
+          }
+        }
+      }
+    },
+    "Без настройки macOS" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No macOS setup"
+          }
+        }
+      }
+    },
+    "действие не требуется" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do Nothing"
+          }
+        }
+      }
+    },
+    "Нажатие клавиши %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press %@ key to"
+          }
+        }
+      }
+    },
+    "Удерживайте %@ и говорите. Отпустите — текст появится в поле ниже." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold %@ and speak. Let go and the text appears in the field below."
+          }
+        }
+      }
+    },
+    "Нажмите %@ и говорите. Нажмите ещё раз — текст появится в поле ниже." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Press %@ and speak. Press it again and the text appears in the field below."
+          }
+        }
+      }
+    },
+    "fn сейчас занята macOS. Чтобы она запускала диктовку: Системные настройки › Клавиатура › «Нажатие клавиши %@» → «действие не требуется». Или выберите другую клавишу выше." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS is using fn right now. To make it start dictation: System Settings › Keyboard › “Press %@ key to” → “Do Nothing”. Or choose a different key above."
+          }
+        }
+      }
+    },
+    "Как пишется" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spelling"
+          }
+        }
+      }
+    },
+    "Как произносят" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sounds like"
+          }
+        }
+      }
+    },
+    "Произношение можно не указывать. Несколько вариантов — через запятую." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“Sounds like” is optional. Separate several with commas."
+          }
+        }
+      }
+    },
+    "Переместить Fenny в «Программы»?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move Fenny to Applications?"
+          }
+        }
+      }
+    },
+    "Fenny открыт прямо из установщика. Чтобы он запускался сам и обновлялся, он должен лежать в папке «Программы»." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny is running straight from the installer. To start at login and receive updates, it needs to be in the Applications folder."
+          }
+        }
+      }
+    },
+    "Переместить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move"
+          }
+        }
+      }
+    },
+    "Не получилось переместить Fenny" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't move Fenny"
+          }
+        }
+      }
+    },
+    "Перетащите Fenny в папку «Программы» сами и откройте его оттуда." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drag Fenny into the Applications folder yourself and open it from there."
+          }
+        }
+      }
+    },
+    "Откройте Системные настройки → Клавиатура" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open System Settings → Keyboard"
+          }
+        }
+      }
+    },
+    "fn свободна — всё готово" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "fn is free — all set"
+          }
+        }
+      }
+    },
+    "Отменить" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undo"
+          }
+        }
+      }
+    },
+    "добавлено в словарь" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "added to dictionary"
+          }
+        }
+      }
+    },
+    "%@ добавлено в словарь" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ added to dictionary"
+          }
+        }
+      }
+    },
+    "Запоминать исправленные слова" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remember corrected words"
+          }
+        }
+      }
+    },
+    "Поправьте слово после диктовки и нажмите Enter — Fenny добавит его в словарь." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fix a word after dictating and press Enter — Fenny adds it to your vocabulary."
+          }
+        }
+      }
+    },
+    "Эта сборка сделана из исходного кода и не проверяет обновления." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This build was made from source and doesn’t check for updates."
+          }
+        }
+      }
+    },
+    "Статистику можно выключить." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can turn statistics off."
+          }
+        }
+      }
+    },
+    "Fenny выходит в интернет, чтобы скачать модель и проверить обновления. Если включено «Помогать улучшать Fenny», раз в день отправляются обезличенные счётчики и отчёты о сбоях. Отчёт о проблеме вы отправляете сами." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny goes online to download the model and check for updates. While “Help improve Fenny” is on, it sends anonymous counts and crash reports once a day. You send a problem report yourself."
+          }
+        }
+      }
+    },
+    "Статистика не отправляется." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No statistics are sent."
+          }
+        }
+      }
+    },
+    "Отчёт о проблеме вы отправляете сами." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You send a problem report yourself."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

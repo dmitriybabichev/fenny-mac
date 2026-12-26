@@ -1,0 +1,28 @@
+{
+  "sourceLanguage" : "ru",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "shouldTranslate" : false
+    },
+    "CFBundleName" : {
+      "shouldTranslate" : false
+    },
+    "NSMicrophoneUsageDescription" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny слушает микрофон только во время диктовки. Звук обрабатывается локально и никуда не отправляется."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenny listens to the microphone only while you’re dictating. Audio is processed locally and never leaves your Mac."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

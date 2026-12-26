@@ -1,0 +1,30 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you got. Please leave out anything private that you dictated.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Fenny version
+      description: Settings › About. If you built it yourself, add the commit.
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: MacBook Air M2, macOS 15.7
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Where were you dictating?
+      description: The app, if the problem happens only there.

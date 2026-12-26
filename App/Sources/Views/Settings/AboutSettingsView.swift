@@ -43,6 +43,10 @@ struct AboutSettingsView: View {
                             Text("·")
                             InkLink(String(localized: "Сайт Fenny"), destination: url)
                         }
+                        if let url = AppLinks.sourceCode {
+                            Text("·")
+                            InkLink(String(localized: "Исходный код"), destination: url)
+                        }
                     }
                     .font(.fennyCaption)
                     .foregroundStyle(Color.fennyTextTertiary)

@@ -6,6 +6,7 @@ import FennyCore
 enum AppLinks {
     static let developerWebsite: URL? = URL(string: "https://dbabichev.com")
     static let productWebsite: URL? = URL(string: "https://fenny.app")
+    static let sourceCode: URL? = URL(string: "https://github.com/dmitriybabichev/fenny-mac")
     /// Not linked from the app yet.
     static let privacyPolicy: URL? = URL(string: "https://fenny.app/privacy")
 

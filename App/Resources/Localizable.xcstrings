@@ -1340,6 +1340,16 @@
         }
       }
     },
+    "Исходный код" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Source code"
+          }
+        }
+      }
+    },
     "История" : {
       "localizations" : {
         "en" : {

@@ -3,9 +3,9 @@
 The most notable changes in recent versions. Older versions are listed at
 [fenny.app/changelog](https://fenny.app/changelog/).
 
-## Unreleased
+## 0.2.20 (2026-12-26)
 
-- The source code is public under the MIT License.
+- New: Fenny is open source under the MIT License. The code is linked in Settings › About.
 
 ## 0.2.19 (2026-12-16)
 
